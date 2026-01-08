@@ -1,73 +1,77 @@
-# Welcome to your Lovable project
+# Attendance Management System
 
-## Project info
+This is the frontend application for the Face Recognition Attendance System. It provides a user-friendly interface for employees to mark attendance using face recognition and for administrators to manage employees, departments, and view attendance reports.
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+## Features
 
-## How can I edit this code?
+- **Face Recognition Attendance**: Secure and quick check-in/check-out using webcam.
+- **Dashboard**: specialized views for Admins and Employees.
+- **Employee Management**: Add, edit, and manage employee records.
+- **Face Enrollment**: Capture and enroll employee faces for recognition.
+- **Department Management**: Organize employees into departments.
+- **Attendance History**: View personal or organization-wide attendance records.
+- **Reports**: Generate and view attendance statistics.
+- **Settings**: Configure work hours, late thresholds, and recognition sensitivity.
 
-There are several ways of editing your application.
+## Technology Stack
 
-**Use Lovable**
+- **Framework**: React with Vite
+- **Language**: TypeScript
+- **Styling**: Tailwind CSS
+- **UI Components**: Shadcn UI
+- **Icons**: Lucide React
+- **Routing**: React Router DOM
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+## Getting Started
 
-Changes made via Lovable will be committed automatically to this repo.
+### Prerequisites
 
-**Use your preferred IDE**
+- Node.js (v18 or higher)
+- npm or yarn
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+### Installation
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+1. **Clone the repository**
+   ```bash
+   git clone <repository-url>
+   cd attendance_management_deployment
+   ```
 
-Follow these steps:
+2. **Install dependencies**
+   ```bash
+   npm install
+   ```
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+3. **Configuration**
+   Create a `.env` file in the root directory and configure the backend API URL.
+   
+   ```env
+   VITE_API_URL=http://check-in-backend.duckdns.org:5000
+   ```
+   > **Note**: The default fallback is `http://localhost:5000` if the variable is not set.
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+4. **Run Development Server**
+   ```bash
+   npm run dev
+   ```
 
-# Step 3: Install the necessary dependencies.
-npm i
+   The application will be available at `http://localhost:8080` (or the port shown in your terminal).
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
+## Project Structure
+
+- `src/components`: Reusable UI components and specific feature components.
+- `src/pages`: Main application pages (Dashboard, Employees, etc.).
+- `src/contexts`: React Contexts (e.g., AuthContext).
+- `src/layouts`: Layout wrappers.
+- `src/utils`: Utility functions.
+- `src/config.ts`: Centralized configuration.
+
+## Deployment
+
+Build the application for production:
+
+```bash
+npm run build
 ```
 
-**Edit a file directly in GitHub**
-
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+The output will be in the `dist` directory, ready to be served by any static file server.
